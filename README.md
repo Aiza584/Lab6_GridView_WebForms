@@ -18,3 +18,28 @@ Run `setup_db.sql` against SQL Server Express or `(LocalDB)\MSSQLLocalDB` to cre
 
 ## Running
 Open `Lab6_GridView_WebForms` as an **ASP.NET Web Site** in Visual Studio (or host via IIS Express) targeting .NET Framework 4.8, and navigate to `/Default.aspx`.
+
+## Repository
+https://github.com/Aiza584/Lab6_GridView_WebForms
+
+## Lab Manual
+The full lab manual for Labs 6–10, with the code walkthrough, screenshots and UML diagrams, is in [docs/Labs_6_to_10_Lab_Manual.docx](docs/Labs_6_to_10_Lab_Manual.docx).
+
+| Lab | Repository |
+|---|---|
+| Lab 6 | https://github.com/Aiza584/Lab6_GridView_WebForms |
+| Lab 7 | https://github.com/Aiza584/Lab7_Books_RazorPages |
+| Lab 8 | https://github.com/Aiza584/Lab8_Products_Razor_Repository |
+| Lab 9 | https://github.com/Aiza584/Lab9_Products_MVC |
+| Lab 10 | https://github.com/Aiza584/Lab10_Products_REST_API |
+
+## UML Diagrams
+
+### Use Case Diagram
+![Use Case Diagram](docs/diagrams/lab6_usecase.png)
+
+### Class Diagram
+![Class Diagram](docs/diagrams/lab6_class.png)
+
+### Sequence Diagram
+![Sequence Diagram](docs/diagrams/lab6_sequence.png)
